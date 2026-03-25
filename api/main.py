@@ -53,3 +53,11 @@ def delete_one_order(order_id: int, db: Session = Depends(get_db)):
     if order is None:
         raise HTTPException(status_code=404, detail="User not found")
     return orders.delete(db=db, order_id=order_id)
+
+# TODO: add post, get (x2), put, and delete endpoints for sandwiches
+
+# TODO: add post, get (x2), put, and delete endpoints for resources
+
+# TODO: add post, get (x2), put, and delete endpoints for recipes
+
+# TODO: add post, get (x2), put, and delete endpoints for order_details
